@@ -1,0 +1,12 @@
+{
+  "name": "briefly",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run server.js",
+    "build": "bun run build.js",
+    "preview": "bun run server.js dist",
+    "test": "bun test"
+  }
+}
